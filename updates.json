@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "informe-finca-rnp@incodoc": {
+      "updates": [
+        {
+          "version": "2.1.0",
+          "update_link": "https://raw.githubusercontent.com/TracyMCR/informe-finca-extension/main/xpi/informe-finca-2.1.0.xpi",
+          "update_hash": "sha256:9355d1dc066c748797878e7a755077d615bece7a4d00bb372325ebf3eed4908f"
+        }
+      ]
+    }
+  }
+}
